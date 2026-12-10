@@ -3,4 +3,4 @@ This Python game lets you keep guessing until you find the secret number. It cou
 ## How to run it
 Open a terminal in this folder and run `python "guess_secret_number(1).py"`.
 ## Screenshot
-![Guess the Secret Number running](screenshot.png)
+![Guess the Secret Number running](a3.png)
